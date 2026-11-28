@@ -1,0 +1,53 @@
+/* General Style */
+body {
+    background-color: #f5f3f8;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Main Heading */
+h1 {
+    color: #684477;
+    font-weight: bold;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+/* Form Labels */
+.form-label {
+    font-weight: bold;
+    color: #51405e;
+}
+
+/* Input Fields */
+.form-control {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    border-color: #9474a8;
+    box-shadow: 0 0 5px #d5c3df;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Error Box */
+#errorBox {
+    color: red;
+}
+
+/* Students and Report */
+#studentsBox,
+#reportBox {
+    line-height: 2;
+}
